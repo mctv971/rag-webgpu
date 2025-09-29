@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🤖 Assistant IA RAG Local avec WebGPU
 
-## Getting Started
+Une application d'intelligence artificielle moderne qui fonctionne **100% côté client** avec RAG (Retrieval-Augmented Generation) et WebGPU.
 
-First, run the development server:
+## ✨ Fonctionnalités
+
+- 🧠 **IA locale** : Phi-3, Gemma, Mistral via WebLLM
+- 📚 **RAG intelligent** : Recherche dans vos documents
+- ⚡ **WebGPU** : Performance GPU optimisée
+- 🔒 **Privé** : Aucune donnée envoyée sur Internet
+- 💾 **Offline** : Fonctionne sans connexion
+- 🎨 **Interface moderne** : Next.js + Tailwind CSS
+
+## 🚀 Démo en ligne
+
+👉 **[Essayer l'application](https://votre-app.vercel.app)**
+
+## 🛠️ Installation locale
 
 ```bash
+# Clone le projet
+git clone https://github.com/USERNAME/rag-webgpu.git
+cd rag-webgpu
+
+# Installe les dépendances
+npm install
+
+# Lance en développement
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Ouvre [http://localhost:3000](http://localhost:3000) dans ton navigateur.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📱 Utilisation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Initialise l'IA** (premier chargement ~2-3GB)
+2. **Upload tes documents** (PDF, TXT, MD...)
+3. **Pose tes questions** à l'assistant !
 
-## Learn More
+## 🎯 Technologies
 
-To learn more about Next.js, take a look at the following resources:
+- **Frontend** : Next.js 15, Tailwind CSS v4, TypeScript
+- **IA** : WebLLM, Transformers.js, WebGPU
+- **Stockage** : IndexedDB, Vector Store maison
+- **State** : Zustand
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🌐 Déploiement
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Compatible avec Vercel, Netlify, GitHub Pages.
 
-## Deploy on Vercel
+```bash
+# Deploy sur Vercel
+npx vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Ou build statique
+npm run build
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 Licence
+
+MIT License - Utilise et modifie librement !
+
+---
+
+⭐ **Star ce projet** si il t'aide ! 
